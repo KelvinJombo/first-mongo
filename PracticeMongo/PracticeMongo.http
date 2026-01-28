@@ -1,0 +1,10 @@
+@PracticeMongo_HostAddress = https://localhost:7253
+
+GET {{PracticeMongo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{PracticeMongo_HostAddress}}/api/products
+
+###
